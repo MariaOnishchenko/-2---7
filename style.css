@@ -1,0 +1,635 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #FFFFFF;
+    font-weight: 400;
+}
+
+.site-wrapper {
+    width: 100%;
+}
+
+.page-wrapper {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/* Кнопки */
+.btn-brown {
+    background-color: #795B58;
+    color: #FFFFFF;
+    border: none;
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.brown-rectangle {
+    width: 35px;
+    height: 36px;
+    background-color: #795B58;
+    flex-shrink: 0;
+}
+
+/* ========== ШАПКА ========== */
+.header {
+    height: 52px;
+    display: flex;
+    align-items: center;
+	margin-top: 33px;
+	margin-bottom: 53px;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brown-rectangle-header {
+    width: 35px;
+    height: 36px;
+    background-color: #795B58;
+    flex-shrink: 0;
+	margin-right: 507px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 84px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    font-size: 18px;
+    text-decoration: none;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.btn-header {
+    width: 228px;
+    height: 52px;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+/* ========== БАННЕР ========== */
+.banner {
+    margin-top: 20px;
+}
+
+.banner-inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.banner-title {
+    font-size: 55px;
+    font-weight: 400;
+    color: #000000;
+    line-height: 1.2;
+    margin-bottom: 150px;
+}
+
+.banner-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* Уберите justify-content: flex-end или замените на: */
+    justify-content: flex-start; /* или просто удалите эту строку */
+}
+
+.banner-description {
+    font-size: 17px;
+    color: #000000;
+    width: 424px;
+    /* margin-bottom: 30px; */
+    line-height: 1.4;
+    /* Добавьте одну из этих строк: */
+    /* margin-top: -100px; поднимает описание (регулируйте значение) */
+    /* ИЛИ */
+    margin-bottom: 150px; /* уменьшите это значение чтобы поднять */
+}
+
+.btn-banner {
+    width: 147px;
+    height: 52px;
+    font-size: 17px;
+    margin-top: auto; /* это прижмет кнопку к низу */
+}
+
+.banner-right {
+    flex-shrink: 0;
+}
+
+.banner-img {
+    width: 685px;
+    height: 801px;
+    object-fit: cover;
+}
+
+/* ========== ТОП-3 ГАЛЕРЕИ ========== */
+.gallery-section {
+    margin-top: 100px;
+}
+
+.section-title-center {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 24px;
+    color: #000000;
+    margin-bottom: 55px;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.gallery-card {
+    width: 420px;
+    border: 1px solid #BD9192;
+    border-top: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-border-top {
+    height: 1px;
+    background-color: #BD9192;
+}
+
+.card-img {
+    width: 100%;
+    height: 203px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-tag {
+    width: 102px;
+    height: 20px;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 4px;
+}
+
+.card-title {
+    font-size: 21px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 0;
+}
+
+.card-date {
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 18px;
+}
+
+.card-description {
+    font-size: 15px;
+    color: #000000;
+    width: 370px;
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    margin-bottom: 15px;
+}
+
+.card-location {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.plane-icon {
+    width: 25px;
+    height: 25px;
+    display: block;
+}
+
+.location-text {
+    font-size: 16px;
+    color: #000000;
+    line-height: 25px;
+}
+
+.btn-card {
+    width: 127px;
+    height: 52px;
+    font-size: 20px;
+}
+
+.gallery-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 66px;
+    margin-bottom: 55px;
+}
+
+.btn-gallery-more {
+    width: 228px;
+    height: 52px;
+    font-size: 17px;
+}
+
+/* ========== КАК ПОСЕТИТЬ ВЫСТАВКУ ========== */
+.visit-section {
+    margin-top: 55px;
+}
+
+.visit-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.visit-left {
+    flex: 1;
+}
+
+.section-title-left {
+    font-size: 36px;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 40px;
+}
+
+.visit-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.step-item {
+    display: flex;
+    gap: 5px;
+}
+
+.brown-rectangle {
+    width: 35px;
+    height: 36px;
+    background-color: #795B58;
+    flex-shrink: 0;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-title {
+    font-size: 21px;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.step-desc {
+    font-size: 17px;
+    color: #000000;
+    line-height: 1.3;
+}
+
+.visit-image {
+    flex-shrink: 0;
+}
+
+.visit-img {
+    width: 685px;
+    height: 465px;
+    object-fit: cover;
+    border: 1px solid #BD9192;
+}
+/* ========== ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ ========== */
+.faq-section {
+    margin-top: 55px;
+}
+
+.faq-items {
+    margin-top: 40px;
+}
+
+.faq-item {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 44px;
+}
+
+.faq-content {
+    flex: 1;
+}
+
+.faq-question {
+    font-size: 21px;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.faq-answer {
+    font-size: 17px;
+    color: #000000;
+    line-height: 1.3;
+}
+
+/* ========== ПОДПИСКА ========== */
+.subscribe-section {
+    margin-top: 102px;
+}
+
+.subscribe-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.subscribe-text {
+    font-size: 21px;
+    color: #000000;
+    margin-bottom: 24px;
+}
+
+.subscribe-form {
+    display: flex;
+    width: 552px;
+    height: 60px;
+    border: 1px solid #000000;
+}
+
+.subscribe-input {
+    flex: 1;
+    border: none;
+    padding-left: 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #000000;
+}
+
+.subscribe-input::placeholder {
+    color: #999;
+    font-size: 20px;
+}
+
+.subscribe-input:focus {
+    outline: none;
+}
+
+.subscribe-btn {
+    width: 190px;
+    height: 100%;
+    background-color: #000000;
+    color: #FFFFFF;
+    border: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+/* ========== ФУТЕР ========== */
+.footer {
+    margin-top: 160px;
+    margin-bottom: 45px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 68px;
+}
+
+.footer-contacts {
+    font-size: 21px;
+    color: #000000;
+    line-height: 1.3;
+}
+
+.footer-links {
+    display: flex;
+    gap: 52px;
+}
+
+.footer-link {
+    font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icon {
+    width: 53px;
+    height: 55px;
+    background-color: #795B58;
+}
+
+.visit-map {
+    width: 685px;
+    height: 465px;
+    border: 1px solid #BD9192;
+    background-color: #f0f0f0;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .visit-map {
+        width: 100%;
+        height: 400px;
+    }
+}
+
+/* ========== АДАПТИВНОСТЬ (МОБИЛЬНЫЕ УСТРОЙСТВА) ========== */
+@media (max-width: 768px) {
+
+    .page-wrapper {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Шапка */
+    .header {
+        height: auto;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .header-left {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .brown-rectangle-header {
+        margin-right: 0;
+    }
+    .header-nav {
+        width: 100%;
+        gap: 15px;
+        justify-content: space-between;
+    }
+    .btn-header {
+        width: 100%;
+    }
+
+    /* Баннер */
+    .banner-inner {
+        flex-direction: column;
+    }
+    .banner-title {
+        font-size: 34px;
+        margin-bottom: 25px;
+    }
+    .banner-description {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .btn-banner {
+        width: 100%;
+        margin-top: 0;
+    }
+    .banner-right {
+        width: 100%;
+    }
+    .banner-img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    .section-title-center { font-size: 28px; }
+    .section-subtitle { font-size: 18px; margin-bottom: 30px; }
+    .gallery-grid { gap: 20px; }
+    .gallery-card {
+        width: 100%;
+    }
+    .card-description {
+        width: 100%;
+    }
+    .card-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .btn-card, .btn-gallery-more {
+        width: 100%;
+    }
+    .gallery-btn-wrapper { margin-top: 30px; margin-bottom: 30px; }
+
+
+    .visit-section { margin-top: 30px; }
+    .visit-inner {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .section-title-left { font-size: 28px; margin-bottom: 25px; }
+    .step-item { gap: 10px; }
+    .visit-image { width: 100%; }
+    .visit-img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    .faq-item {
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+    .faq-question { font-size: 19px; }
+    .faq-answer { font-size: 15px; }
+
+
+    .subscribe-section { margin-top: 50px; }
+    .subscribe-form {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        border: none;
+        gap: 12px;
+    }
+    .subscribe-input {
+        width: 100%;
+        height: 50px;
+        border: 1px solid #000;
+    }
+    .subscribe-btn {
+        width: 100%;
+        height: 50px;
+    }
+
+   
+    .footer { margin-top: 60px; margin-bottom: 30px; }
+    .footer-inner {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .footer-left { gap: 25px; }
+    .footer-links { flex-direction: column; gap: 10px; }
+    .social-icons { gap: 12px; }
+    .social-icon { width: 40px; height: 40px; }
+}

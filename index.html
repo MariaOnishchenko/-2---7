@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-гайд | Галереи Петербурга</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=08228bcf-b97e-4c58-9b78-496e5ca6fc07&lang=ru_RU"
+        type="text/javascript"></script>
+</head>
+
+<body>
+    <div class="site-wrapper">
+        <div class="page-wrapper">
+            <!-- Шапка -->
+            <header class="header">
+                <div class="header-inner">
+                    <div class="header-left">
+                        <a href="index.html" class="brown-rectangle-header"></a>
+                        <nav class="header-nav">
+                            <a href="#" class="nav-link">О нас</a>
+                            <a href="#" class="nav-link">Контакты</a>
+                            <a href="gallery.html" class="nav-link">Галерея</a>
+                        </nav>
+                    </div>
+                    <button class="btn-brown btn-header">УЗНАТЬ БОЛЬШЕ</button>
+                </div>
+            </header>
+        </div>
+
+        <!-- Баннер -->
+        <section class="banner">
+            <div class="page-wrapper">
+                <div class="banner-inner">
+                    <div class="banner-left">
+                        <h1 class="banner-title">САЙТ-ГАЙД<br>ГАЛЕРЕИ<br>ПЕТЕРБУРГА</h1>
+                        <p class="banner-description">Обзор камерных и интересных галерей Петербурга.<br>Актуальные
+                            выставки и проекты. Гайд помогает ориентироваться в богатстве художественной жизни города.
+                        </p>
+                        <button class="btn-brown btn-banner">Перейти</button>
+                    </div>
+                    <div class="banner-right">
+                        <img src="images/index/1.png" alt="Баннер" class="banner-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: Топ-3 галереи Петербурга -->
+        <section class="gallery-section">
+            <div class="page-wrapper">
+                <h2 class="section-title-center">Топ-3 галереи Петербурга</h2>
+                <p class="section-subtitle">Рекомендуемые экспозиции этого месяца</p>
+
+                <div class="gallery-grid">
+                    <!-- Карточка 1 -->
+                    <div class="gallery-card">
+                        <div class="card-border-top"></div>
+                        <img src="images/index/2.png" alt="Галерея 1" class="card-img">
+                        <div class="card-content">
+                            <div class="card-tag">Искусство</div>
+                            <h3 class="card-title">Пробуждение</h3>
+                            <p class="card-date">31 октября 2025 – 20 января 2026</p>
+                            <p class="card-description">Размышление о пути человеческой души: о прохождении сквозь
+                                собственный мрак и обретении внутреннего света</p>
+                            <div class="card-footer">
+                                <div class="card-location">
+                                    <img src="images/index/plane.png" alt="Локация" class="plane-icon">
+                                    <span class="location-text">Joy Gallery</span>
+                                </div>
+                                <button class="btn-brown btn-card">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 2 -->
+                    <div class="gallery-card">
+                        <div class="card-border-top"></div>
+                        <img src="images/index/3.png" alt="Галерея 2" class="card-img">
+                        <div class="card-content">
+                            <div class="card-tag">Искусство</div>
+                            <h3 class="card-title">Литография: 20 век</h3>
+                            <p class="card-date">21 ноября – 14 декабря 2025</p>
+                            <p class="card-description">Литография, изобретённая в конце XVIII века, в XX веке пережила
+                                настоящий ренессанс.</p>
+                            <div class="card-footer">
+                                <div class="card-location">
+                                    <img src="images/index/plane.png" alt="Локация" class="plane-icon">
+                                    <span class="location-text">Eggz Gallery</span>
+                                </div>
+                                <button class="btn-brown btn-card">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="gallery-card">
+                        <div class="card-border-top"></div>
+                        <img src="images/index/4.png" alt="Галерея 3" class="card-img">
+                        <div class="card-content">
+                            <div class="card-tag">Искусство</div>
+                            <h3 class="card-title">MIST</h3>
+                            <p class="card-date">7 Ноября 2025 – 11 Января 2026</p>
+                            <p class="card-description">Туман отсылает к размытым границам реальности, подчёркивает её
+                                зыбкость и неопределённость.</p>
+                            <div class="card-footer">
+                                <div class="card-location">
+                                    <img src="images/index/plane.png" alt="Локация" class="plane-icon">
+                                    <span class="location-text">Anna Nova</span>
+                                </div>
+                                <button class="btn-brown btn-card">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-btn-wrapper">
+                    <button class="btn-brown btn-gallery-more">Узнать больше</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: Как посетить выставку -->
+        <section class="visit-section">
+            <div class="page-wrapper">
+                <div class="visit-inner">
+                    <div class="visit-left">
+                        <h2 class="section-title-left">Как посетить выставку</h2>
+                        <div class="visit-steps">
+                            <div class="step-item">
+                                <div class="brown-rectangle"></div>
+                                <div class="step-content">
+                                    <div class="step-title">Выберите выставку</div>
+                                    <div class="step-desc">Изучите описания и выберите интересную вам экспозицию</div>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="brown-rectangle"></div>
+                                <div class="step-content">
+                                    <div class="step-title">Купите билет онлайн</div>
+                                    <div class="step-desc">Забронируйте билеты заранее через официальные сайты галерей
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="brown-rectangle"></div>
+                                <div class="step-content">
+                                    <div class="step-title">Планируйте визит</div>
+                                    <div class="step-desc">Учтите время работы галерей и возможные очереди</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="visit-image">
+                        <img src="images/index/5.png" alt="Как посетить выставку" class="visit-img">
+                    </div> -->
+                    <div class="visit-image">
+                        <div id="map" class="visit-map"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: Часто задаваемые вопросы -->
+        <section class="faq-section">
+            <div class="page-wrapper">
+                <h2 class="section-title-center">Часто задаваемые вопросы?</h2>
+                <div class="faq-items">
+                    <div class="faq-item">
+                        <div class="brown-rectangle"></div>
+                        <div class="faq-content">
+                            <div class="faq-question">Что это за сайт?</div>
+                            <div class="faq-answer">Это онлайн-платформа, на которой можно ознакомиться с галереями
+                                Петербурга и приобрести билет.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="brown-rectangle"></div>
+                        <div class="faq-content">
+                            <div class="faq-question">Как найти нужную информацию?</div>
+                            <div class="faq-answer">Используйте строку поиска в верхней части страницы или перейдите в
+                                соответствующий раздел меню, чтобы быстро найти нужный контент.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="brown-rectangle"></div>
+                        <div class="faq-content">
+                            <div class="faq-question">Как сделать заказ / воспользоваться услугой?</div>
+                            <div class="faq-answer">Выберите интересующий товар/услугу, добавьте в корзину, перейдите к
+                                оформлению заказа, укажите данные доставки и оплатите удобным способом.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="brown-rectangle"></div>
+                        <div class="faq-content">
+                            <div class="faq-question">Можно ли изменить личные данные после регистрации?</div>
+                            <div class="faq-answer">Да, в личном кабинете вы можете изменить контактную информацию,
+                                пароль и другие настройки аккаунта.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: Не пропустите новые выставки -->
+        <section class="subscribe-section">
+            <div class="page-wrapper">
+                <div class="subscribe-inner">
+                    <h2 class="section-title-center">Не пропустите новые выставки</h2>
+                    <p class="subscribe-text">Подпишитесь на нашу рассылку и получайте информацию о новых экспозициях
+                        первыми</p>
+                    <div class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" class="subscribe-input">
+                        <button class="subscribe-btn">Подписаться</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="page-wrapper">
+                <div class="footer-inner">
+                    <div class="footer-left">
+                        <div class="footer-contacts">
+                            КОНТАКТЫ<br>
+                            +7 (812) 275-97-62
+                        </div>
+                        <div class="footer-links">
+                            <a href="#" class="footer-link">Политика обеспечения доступа</a>
+                            <a href="#" class="footer-link">Manage cookies</a>
+                        </div>
+                    </div>
+                    <div class="footer-right">
+                        <div class="social-icons">
+                            <div class="social-icon"></div>
+                            <div class="social-icon"></div>
+                            <div class="social-icon"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script>
+        ymaps.ready(init);
+
+        function init() {
+            // Создаем карту
+            var myMap = new ymaps.Map("map", {
+                center: [59.9343, 30.3351], // Координаты центра Санкт-Петербурга
+                zoom: 13,
+                controls: ['zoomControl', 'fullscreenControl']
+            });
+
+            // Добавляем метки галерей (координаты примерные - замените на реальные)
+            var galleries = [
+                {
+                    coords: [59.9386, 30.3141],
+                    name: "Joy Gallery",
+                    address: "ул. Примерная, 1"
+                },
+                {
+                    coords: [59.9342, 30.3350],
+                    name: "Eggz Gallery",
+                    address: "Невский проспект, 20"
+                },
+                {
+                    coords: [59.9300, 30.3200],
+                    name: "Anna Nova",
+                    address: "ул. Искусств, 4"
+                }
+
+            ];
+
+            // Добавляем метки на карту
+            galleries.forEach(function (gallery) {
+                var placemark = new ymaps.Placemark(gallery.coords, {
+                    hintContent: gallery.name,
+                    balloonContent: '<strong>' + gallery.name + '</strong><br>' + gallery.address
+                }, {
+                    preset: 'islands#brownDotIconWithCaption' // Коричневый маркер
+                });
+
+                myMap.geoObjects.add(placemark);
+            });
+        }
+    </script>
+</body>
+
+</html>

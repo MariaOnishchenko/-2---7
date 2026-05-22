@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сайт-гайд | Галереи Петербурга</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=08228bcf-b97e-4c58-9b78-496e5ca6fc07&lang=ru_RU"
+    type="text/javascript"></script>
+</head>
+
+<body>
+  <div class="site-wrapper">
+    <div class="page-wrapper">
+      <!-- Шапка -->
+      <header class="header">
+        <div class="header-inner">
+          <div class="header-left">
+            <a href="index.html" class="brown-rectangle-header"></a>
+            <nav class="header-nav">
+              <a href="#" class="nav-link">О нас</a>
+              <a href="#" class="nav-link">Контакты</a>
+              <a href="#" class="nav-link">Галерея</a>
+            </nav>
+          </div>
+          <button class="btn-brown btn-header">УЗНАТЬ БОЛЬШЕ</button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Блок: Галереи -->
+    <section class="galleries-section">
+      <div class="page-wrapper">
+        <div class="galleries-header">
+          <h2 class="galleries-title">Галереи</h2>
+        </div>
+
+        <div class="galleries-grid">
+          <!-- Карточка 1 -->
+          <div class="gallery-item-card">
+            <img src="images/gallery/cup.png" alt="С чего начинается дом" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">С чего начинается дом</h3>
+              <p class="gallery-item-date">13.02.2026 – 31.03.2026</p>
+              <p class="gallery-item-description">Что остается, когда уходят люди, меняются дома, забываются слова?</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Art Maley Gallery</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="gallery-item-card">
+            <img src="images/gallery/blue-squares.png" alt="Focus: Фотография" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">Focus: Фотография</h3>
+              <p class="gallery-item-date">18.10.2025 – 04.12.2025</p>
+              <p class="gallery-item-description">Проект создаст пространство для диалога между известными и молодыми
+                художниками.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>MYTH</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="gallery-item-card">
+            <img src="images/gallery/furniture.png" alt="Коллекция Куниных" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">Коллекция Куниных</h3>
+              <p class="gallery-item-date">17.10.2025 – 09.03.2026</p>
+              <p class="gallery-item-description">Собрание семьи Куниных – последняя коллекция предметов искусства в
+                Санкт-Петербурге.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>KGALLERY</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 4 -->
+          <div class="gallery-item-card">
+            <img src="images/gallery/exhibition-hall.png" alt="ПЕТР ШВЕЦОВ. №14. 2026" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">ПЕТР ШВЕЦОВ. №14. 2026</h3>
+              <p class="gallery-item-date">21 февраля 2026 – 21 апреля 2026</p>
+              <p class="gallery-item-description">Серия темных большеформатных работ, изображающих болота.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Marina Gisich Gallery</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 5 -->
+          <div class="gallery-item-card">
+            <img src="images/gallery/magazines.png" alt="7 Новых выставок" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">7 Новых выставок</h3>
+              <p class="gallery-item-date"></p>
+              <p class="gallery-item-description">Музей современного искусства и креативное пространство в
+                Санкт-Петербурге
+                на Васильевском острове.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Артмуза</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 6 -->
+          <div class="gallery-item-card">
+            <img src="images/gallery/bridge-lights.png" alt="Синхронизация" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">Синхронизация</h3>
+              <p class="gallery-item-date">7 ноября – 9 февраля</p>
+              <p class="gallery-item-description">Посвящена исследованию времени как личного, научного и
+                технологического
+                феномена.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Галерея Цифергауз</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 1 -->
+          <div class="gallery-item-card">
+            <img src="images/index/2.png" alt="Пробуждение" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">Пробуждение</h3>
+              <p class="gallery-item-date">31 октября 2025 – 20 января 2026</p>
+              <p class="gallery-item-description">Размышление о пути человеческой души: о прохождении сквозь собственный
+                мрак и
+                обретении внутреннего света</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Joy Gallery</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="gallery-item-card">
+            <img src="images/index/3.png" alt="Литография: 20 век" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">Литография: 20 век</h3>
+              <p class="gallery-item-date">21 ноября – 14 декабря 2025</p>
+              <p class="gallery-item-description">Литография, изобретённая в конце XVIII века, в XX веке пережила
+                настоящий
+                ренессанс.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Eggz Gallery</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="gallery-item-card">
+            <img src="images/index/4.png" alt="MIST" class="gallery-item-img">
+            <div class="gallery-item-content">
+              <div class="gallery-item-tag">Искусство</div>
+              <h3 class="gallery-item-title">MIST</h3>
+              <p class="gallery-item-date">7 Ноября 2025 – 11 Января 2026</p>
+              <p class="gallery-item-description">Туман отсылает к размытым границам реальности, подчёркивает её
+                зыбкость и
+                неопределённость.</p>
+              <div class="gallery-item-footer">
+                <div class="gallery-item-location">
+                  <img src="images/index/plane.png" alt="Локация" class="plane-icon-small">
+                  <span>Anna Nova</span>
+                </div>
+                <button class="btn-brown gallery-item-btn">Подробнее</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Блок: Не пропустите новые выставки -->
+    <section class="subscribe-section">
+      <div class="page-wrapper">
+        <div class="subscribe-inner">
+          <h2 class="section-title-center">Не пропустите новые выставки</h2>
+          <p class="subscribe-text">Подпишитесь на нашу рассылку и получайте информацию о новых экспозициях первыми</p>
+          <div class="subscribe-form">
+            <input type="email" placeholder="Ваш email" class="subscribe-input">
+            <button class="subscribe-btn">Подписаться</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="page-wrapper">
+        <div class="footer-inner">
+          <div class="footer-left">
+            <div class="footer-contacts">
+              КОНТАКТЫ<br>
+              +7 (812) 275-97-62
+            </div>
+            <div class="footer-links">
+              <a href="#" class="footer-link">Политика обеспечения доступа</a>
+              <a href="#" class="footer-link">Manage cookies</a>
+            </div>
+          </div>
+          <div class="footer-right">
+            <div class="social-icons">
+              <div class="social-icon"></div>
+              <div class="social-icon"></div>
+              <div class="social-icon"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script>
+    ymaps.ready(init);
+
+    function init() {
+      // Создаем карту
+      var myMap = new ymaps.Map("map", {
+        center: [59.9343, 30.3351], // Координаты центра Санкт-Петербурга
+        zoom: 13,
+        controls: ['zoomControl', 'fullscreenControl']
+      });
+
+      // Добавляем метки галерей (координаты примерные - замените на реальные)
+      var galleries = [
+        {
+          coords: [59.9386, 30.3141],
+          name: "Joy Gallery",
+          address: "ул. Примерная, 1"
+        },
+        {
+          coords: [59.9342, 30.3350],
+          name: "Eggz Gallery",
+          address: "Невский проспект, 20"
+        },
+        {
+          coords: [59.9300, 30.3200],
+          name: "Anna Nova",
+          address: "ул. Искусств, 4"
+        }
+
+      ];
+
+      // Добавляем метки на карту
+      galleries.forEach(function (gallery) {
+        var placemark = new ymaps.Placemark(gallery.coords, {
+          hintContent: gallery.name,
+          balloonContent: '<strong>' + gallery.name + '</strong><br>' + gallery.address
+        }, {
+          preset: 'islands#brownDotIconWithCaption' // Коричневый маркер
+        });
+
+        myMap.geoObjects.add(placemark);
+      });
+    }
+  </script>
+</body>
+
+</html>
